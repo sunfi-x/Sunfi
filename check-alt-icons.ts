@@ -1,0 +1,11 @@
+import * as Lucide from 'lucide-react';
+console.log("Code:", !!Lucide.Code);
+console.log("Play:", !!Lucide.Play);
+console.log("Camera:", !!Lucide.Camera);
+console.log("MessageSquare:", !!Lucide.MessageSquare);
+console.log("Globe:", !!Lucide.Globe);
+console.log("Users:", !!Lucide.Users);
+console.log("Phone:", !!Lucide.Phone);
+console.log("Mail:", !!Lucide.Mail);
+console.log("ArrowUp:", !!Lucide.ArrowUp);
+console.log("Heart:", !!Lucide.Heart);
